@@ -1,0 +1,8 @@
+Canister - v25
+Tape Name: SAMPLE-001
+Tape Size: 6.4 TB
+
+  2.5 GB  /Sample Project/Video/clip-001.mov
+  48 MB   /Sample Project/Audio/take-001.wav
+  12 KB   /Sample Project/Notes/shot-list.txt
+  0 Bytes /empty.txt
